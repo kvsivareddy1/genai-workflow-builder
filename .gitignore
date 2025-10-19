@@ -1,0 +1,33 @@
+# Dependencies
+frontend/node_modules/
+backend/venv/
+backend/__pycache__/
+backend/services/__pycache__/
+
+# Environment variables
+backend/.env
+
+# Build files
+frontend/build/
+
+# Database
+*.db
+backend/chroma_db/
+
+# Uploads
+backend/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+npm-debug.log*
